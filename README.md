@@ -14,11 +14,11 @@ x install AstrBot
 
 ## Code insight
 
-Total: **347,196** lines of code across **1355** files in the top 5 languages.
+Total: **346,680** lines of code across **1355** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 254,321 | 4,100 | 35,693 | 884 |
+| Python | 253,799 | 4,046 | 35,483 | 884 |
 | Json | 37,541 | 0 | 7 | 169 |
 | TypeScript | 16,172 | 2,042 | 2,522 | 82 |
 | Vue | 13,916 | 167 | 1,080 | 204 |
@@ -33,27 +33,27 @@ Total: **347,196** lines of code across **1355** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.30.0-beta.2` (2026-11-26)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 47,703 · **Forks**: 3,699 · **Open issues**: 6,885 · **Contributors**: 420
+- **Stars**: 47,760 · **Forks**: 3,708 · **Open issues**: 6,885 · **Contributors**: 420
 
 ## Totals (cumulative)
 
-- **Releases**: 265 · **Merged PRs**: 2216 · **Open PRs**: 532 · **Closed issues**: 6121 · **Open issues**: 764 · **Commits**: 5660
+- **Releases**: 265 · **Merged PRs**: 2226 · **Open PRs**: 543 · **Closed issues**: 6124 · **Open issues**: 761 · **Commits**: 5670
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 165 | 203 | 68 | 92 | 157 |
-| last60d | 2026-09-30 | 9 | 329 | 369 | 174 | 171 | 294 |
-| 90d | 2026-08-31 | 14 | 451 | 453 | 244 | 212 | 447 |
-| last180d | 2026-06-02 | 44 | 845 | 521 | 670 | 375 | 877 |
-| 360d | 2025-12-04 | 100 | 1677 | 532 | 3349 | 743 | 2109 |
-| last720d | 2024-12-09 | 100 | 2172 | 532 | 5967 | 764 | 4739 |
+| 30d | 2026-10-31 | 4 | 167 | 205 | 67 | 87 | 167 |
+| last60d | 2026-10-01 | 9 | 331 | 377 | 169 | 168 | 304 |
+| 90d | 2026-09-01 | 13 | 451 | 462 | 243 | 204 | 457 |
+| last180d | 2026-06-03 | 44 | 850 | 532 | 660 | 370 | 887 |
+| 360d | 2025-12-05 | 100 | 1687 | 543 | 3333 | 740 | 2119 |
+| last720d | 2024-12-10 | 100 | 2182 | 543 | 5970 | 761 | 4748 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for AstrBot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:48:16Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:55:17Z._
