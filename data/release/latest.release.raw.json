@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/AstrBotDevs/AstrBot/releases/466627257",
-  "assets_url": "https://api.github.com/repos/AstrBotDevs/AstrBot/releases/466627257/assets",
-  "upload_url": "https://uploads.github.com/repos/AstrBotDevs/AstrBot/releases/466627257/assets{?name,label}",
-  "html_url": "https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.2",
-  "id": 466627257,
+  "url": "https://api.github.com/repos/AstrBotDevs/AstrBot/releases/467881933",
+  "assets_url": "https://api.github.com/repos/AstrBotDevs/AstrBot/releases/467881933/assets",
+  "upload_url": "https://uploads.github.com/repos/AstrBotDevs/AstrBot/releases/467881933/assets{?name,label}",
+  "html_url": "https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.3",
+  "id": 467881933,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOIlMBmM4b0Cq5",
-  "tag_name": "v4.30.2",
+  "node_id": "RE_kwDOIlMBmM4b40_N",
+  "tag_name": "v4.30.3",
   "target_commitish": "master",
-  "name": "v4.30.2",
+  "name": "v4.30.3",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-02T16:55:30Z",
-  "updated_at": "2026-12-02T16:59:17Z",
-  "published_at": "2026-12-02T16:57:58Z",
+  "created_at": "2026-12-03T14:37:46Z",
+  "updated_at": "2026-12-03T14:41:05Z",
+  "published_at": "2026-12-03T14:41:02Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/AstrBotDevs/AstrBot/releases/assets/823208420",
-      "id": 823208420,
-      "node_id": "RA_kwDOIlMBmM4xESnk",
-      "name": "AstrBot-v4.30.2-dashboard.zip",
+      "url": "https://api.github.com/repos/AstrBotDevs/AstrBot/releases/assets/827603016",
+      "id": 827603016,
+      "node_id": "RA_kwDOIlMBmM4xVDhI",
+      "name": "AstrBot-v4.30.3-dashboard.zip",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,16 +65,15 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 7617645,
-      "digest": "sha256:6558f1c8bdd2a1fb8d7de483348584082a1d60cf452cfd5276ab3525006b1a6d",
-      "download_count": 35,
-      "created_at": "2026-12-02T16:57:59Z",
-      "updated_at": "2026-12-02T16:58:00Z",
-      "browser_download_url": "https://github.com/AstrBotDevs/AstrBot/releases/download/v4.30.2/AstrBot-v4.30.2-dashboard.zip"
+      "size": 7622830,
+      "digest": "sha256:e9ce3993edad59f442c25c4cbe6b57325a78fe9ee66ec31f0812b011fdce0465",
+      "download_count": 175,
+      "created_at": "2026-12-03T14:41:03Z",
+      "updated_at": "2026-12-03T14:41:05Z",
+      "browser_download_url": "https://github.com/AstrBotDevs/AstrBot/releases/download/v4.30.3/AstrBot-v4.30.3-dashboard.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/AstrBotDevs/AstrBot/tarball/v4.30.2",
-  "zipball_url": "https://api.github.com/repos/AstrBotDevs/AstrBot/zipball/v4.30.2",
-  "body": "## [4.30.2] - 2026-12-03\r\n\r\n在上一个版本 v4.30.0 中，我们进行了大量更新，详见：[v4.30.0 更新日志](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0)。如果你正在从 v4.30.0 之前的版本升级，建议先查看该版本的更新日志。\r\n\r\nThe previous release, v4.30.0, introduced many updates. See the [v4.30.0 release notes](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0) for details. If you are upgrading from a version earlier than v4.30.0, we recommend reading those release notes first.\r\n\r\n## v4.30.0 → v4.30.2\r\n\r\n### 插件\r\n\r\n- 加载失败的插件现在也会显示在「已安装」列表中，支持查看可用更新并直接更新；新版本加载失败时会恢复原插件文件。插件列表 API 通过 `failed` 字段标识加载失败的插件。(#11598)\r\n- 修复首次安装插件时未正确阻止不兼容版本的问题，统一插件安装、上传和更新时的版本检查与提示。(#11585)\r\n- 修复插件市场搜索后分类数量未更新的问题。(#11592)\r\n\r\n### 消息平台与会话\r\n\r\n- 修复 Telegram 轮询在连接池超时后无法正常恢复的问题。(#10396)\r\n- 修复 QQ 官方机器人群聊中 @ 机器人无法正常唤醒的问题。(#11588)\r\n- 删除会话绑定的配置文件后，会话重新遵循机器人路由配置，并在管理面板中正确显示继承状态。(#11597)\r\n- 为仅 @ 或唤醒词触发、无说明的文件上传、知识库上下文、Dify 纯图片请求及 Gemini 纯图片响应补充英文提示词与回退文本，遵循系统语言设置。(#11586)\r\n- 修复 FAISS 检索结果受存储层默认条数限制而丢失部分已排序文档的问题。(#11552)\r\n\r\n### 管理面板与 ChatUI\r\n\r\n- 修复 ChatUI 切换右侧面板时两个面板并排显示的问题；面板打开时对应按钮保持高亮，没有可用插件视图时隐藏工作台的「＋」按钮。(#11439)\r\n- 优化模型提供商选择卡片的布局、赞助商说明和悬停交互。(#11590)\r\n- 修复桌面客户端在密码状态已正常时仍显示旧的密码修改提示的问题。(#11599)\r\n\r\n### 安全与维护\r\n\r\n- 加强管理面板会话 JWT 校验，防止限定用途的令牌被用于普通会话认证；完善 WebSocket、备份下载和插件页面桥接路径的校验。(#11582)\r\n- 修复模型提供商错误信息中 Bearer 凭据脱敏不完整的问题，覆盖更多合法字符及末尾填充字符。(#11600)\r\n- 同步 `requirements.txt` 与 `pyproject.toml` 中的 FAISS 最低版本要求。(#10705)\r\n- 文档部署改用 SSH 密钥认证；更新多语言 README 的功能介绍与部署说明，并移除旧的安装脚本测试。(#11572, #11579, #11573)\r\n\r\n## English\r\n\r\n### Plugins\r\n\r\n- Plugins that fail to load now appear under **Installed**, show available updates, and can be updated directly. If the new version fails to load, the previous plugin files are restored. The plugin list API identifies failed plugins with the `failed` field. (#11598)\r\n- Fix incompatible plugin versions being accepted on first installation, and align version checks and messages across installation, upload, and update flows. (#11585)\r\n- Fix marketplace category counts not updating after a search. (#11592)\r\n\r\n### Messaging platforms and sessions\r\n\r\n- Recover Telegram polling after connection pool timeouts. (#10396)\r\n- Restore group @mention wakeups for QQ Official bots. (#11588)\r\n- After a session's selected configuration profile is deleted, follow bot routing again and display the inherited state correctly in the dashboard. (#11597)\r\n- Add English prompts and fallback text for bare mentions or wake words, uncaptioned file uploads, knowledge-base context, image-only Dify requests, and image-only Gemini responses, following the system language setting. (#11586)\r\n- Fix ranked FAISS retrieval results being truncated by the storage layer's default result limit. (#11552)\r\n\r\n### Dashboard and ChatUI\r\n\r\n- Show only one ChatUI right panel when switching panels, keep the active panel button highlighted, and hide the workbench **+** button when no plugin views are available. (#11439)\r\n- Improve provider selection card layouts, sponsor descriptions, and hover interactions. (#11590)\r\n- Dismiss stale password-change prompts in the desktop client once the server confirms the password status is healthy. (#11599)\r\n\r\n### Security and maintenance\r\n\r\n- Tighten dashboard session JWT validation so scoped tokens cannot be used for general session authentication. Improve validation for WebSockets, backup downloads, and the plugin-page bridge path. (#11582)\r\n- Redact complete Bearer credentials in provider errors, including additional valid token characters and trailing padding. (#11600)\r\n- Align the minimum FAISS version in `requirements.txt` with `pyproject.toml`. (#10705)\r\n- Use SSH key authentication for documentation deployment, refresh features and deployment instructions in multilingual READMEs, and remove the old installation script test. (#11572, #11579, #11573)\r\n\r\n## What's Changed\r\n* fix(ci): use SSH key for documentation deployment by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11572\r\n* fix(deps): sync requirements.txt with pyproject.toml by @inertialobs in https://github.com/AstrBotDevs/AstrBot/pull/10705\r\n* fix: recover Telegram polling from connection pool timeouts by @wcqqq1214 in https://github.com/AstrBotDevs/AstrBot/pull/10396\r\n* fix(chatui): show one right panel at a time, highlight open panel buttons, hide an empty workbench + by @liquidtoy001 in https://github.com/AstrBotDevs/AstrBot/pull/11439\r\n* docs: refresh README features and deployment instructions by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11579\r\n* fix(dashboard): tighten dashboard session JWT claim checks by @RC-CHN in https://github.com/AstrBotDevs/AstrBot/pull/11582\r\n* fix: block incompatible plugin installations by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11585\r\n* fix(qqofficial): restore group mention wakeups by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11588\r\n* perf: improve provider card style by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11590\r\n* fix: update marketplace category counts after search by @bvzrays in https://github.com/AstrBotDevs/AstrBot/pull/11592\r\n* feat(i18n): localize hardcoded Chinese LLM prompts by @opticblu in https://github.com/AstrBotDevs/AstrBot/pull/11586\r\n* fix(config): follow bot routing after deleting a session profile by @Konatsu0217 in https://github.com/AstrBotDevs/AstrBot/pull/11597\r\n* remove test_install_script.py by @Sha1rholder in https://github.com/AstrBotDevs/AstrBot/pull/11573\r\n* fix: keep ranked FAISS documents beyond the storage default limit by @xianshujun in https://github.com/AstrBotDevs/AstrBot/pull/11552\r\n* fix: keep failed plugins visible and updatable by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11598\r\n* fix: redact complete bearer tokens in provider errors by @duya-aaa in https://github.com/AstrBotDevs/AstrBot/pull/11600\r\n* fix(dashboard): dismiss stale desktop password prompt by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11599\r\n* chore: bump version to 4.30.1 by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11605\r\n* chore: prepare v4.30.2 release by @Soulter in https://github.com/AstrBotDevs/AstrBot/pull/11606\r\n\r\n## New Contributors\r\n* @bvzrays made their first contribution in https://github.com/AstrBotDevs/AstrBot/pull/11592\r\n* @opticblu made their first contribution in https://github.com/AstrBotDevs/AstrBot/pull/11586\r\n* @Konatsu0217 made their first contribution in https://github.com/AstrBotDevs/AstrBot/pull/11597\r\n* @xianshujun made their first contribution in https://github.com/AstrBotDevs/AstrBot/pull/11552\r\n* @duya-aaa made their first contribution in https://github.com/AstrBotDevs/AstrBot/pull/11600\r\n\r\n**Full Changelog**: https://github.com/AstrBotDevs/AstrBot/compare/v4.30.0...v4.30.2",
-  "mentions_count": 11
+  "tarball_url": "https://api.github.com/repos/AstrBotDevs/AstrBot/tarball/v4.30.3",
+  "zipball_url": "https://api.github.com/repos/AstrBotDevs/AstrBot/zipball/v4.30.3",
+  "body": "## [4.30.3] - 2026-12-03\n\nv4.30.0 中包含大量更新。如果你正在从 v4.30.0 之前的版本升级，建议先查看 [v4.30.0 更新日志](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0)。\n\nv4.30.0 introduced many updates. If you are upgrading from an earlier version, we recommend reading the [v4.30.0 release notes](https://github.com/AstrBotDevs/AstrBot/releases/tag/v4.30.0) first.\n\n## v4.30.2 → v4.30.3\n\n### 升级说明\n\n- 模型参数入口由「模型配置 → 自定义请求体参数 → 修改」移至「模型配置 → 高级设置」；「思考强度」直接显示在模型配置主区域。(#11187)\n- Gemini 提供商级别的「思考级别」移至各模型的「思考强度」。如果之前配置过该选项，请在相应模型中重新设置；未设置时使用模型默认值。(#11187)\n- OpenAI Responses 模型的自定义请求参数若使用 `max_tokens`，请改为 `max_output_tokens`。NVIDIA 托管的 MiniMax M3 不再自动补充 `max_tokens`，如有需要请手动设置。(#11187)\n\n### 改进\n\n- 简化模型配置面板，可直接编辑思考强度、生成参数、上下文限制与自定义请求参数；优化移动端布局和配置项校验，保存时省略空的可选参数。(#11187)\n- 新增中英文升级指南；CLI 启动的实例在 WebUI 更新时显示对应的包管理器升级命令与指南链接。(#11625, #11621)\n- 完善插件视图文档，说明侧边栏标题的配置与显示方式。(#11623)\n\n### 修复\n\n- 修复 v4.30.0, v4.30.2 下启动桌面端时偶现的 “AstrBot 启动失败” 的问题。\n- 修复 QQ 官方机器人发送 `At(qq=\"all\")` 时被静默丢弃的问题，支持群聊和频道中的 `@全体成员`，私聊不输出该标记。(#11387)\n- 修复插件配置尚未加载或加载失败时仍可保存的问题，避免发送空配置并触发不必要的插件重载。(#11593)\n- 修复关闭电脑使用管理员限制后，普通成员可通过 `send_message_to_user` 向其他会话发送消息的问题；跨会话发送始终要求 AstrBot 管理员权限。(#11631)\n- 修复插件平台适配器的 `logo_token` 出现在配置表单并被保存的问题，同时恢复其图标在统计、会话、追踪等页面的显示。(#11502)\n- 完善 Anthropic API Key 校验与默认输出上限，修复 Gemini 请求参数兼容性，并保留配置的 MiniMax TTS 语速、音量和音调。(#11187)\n\n### 维护\n\n- 移除 EventBus 分发和生命周期启动测试中的时间依赖，提高测试稳定性。(#11627)\n\n## English\n\n### Upgrade notes\n\n- Move **Model configuration → Custom request body parameters → Modify** to **Model configuration → Advanced Settings**. **Reasoning Effort** now appears in the main model configuration area. (#11187)\n- Move Gemini's provider-level **Thinking Level** to each model's **Reasoning Effort**. Reapply any previously configured value in the corresponding model; unset values use the model default. (#11187)\n- If an OpenAI Responses model uses `max_tokens` in its custom request parameters, rename it to `max_output_tokens`. NVIDIA-hosted MiniMax M3 no longer receives an automatic `max_tokens` fallback; set it explicitly if needed. (#11187)\n\n### Improvements\n\n- Simplify model configuration with direct editing of reasoning effort, generation parameters, context limits, and custom request parameters. Improve mobile layouts and configuration validation, and omit empty optional parameters on save. (#11187)\n- Add Chinese and English upgrade guides. For CLI-launched instances, show the appropriate package-manager upgrade command and guide link when an update is attempted in the WebUI. (#11625, #11621)\n- Clarify how plugin view sidebar titles are configured and displayed. (#11623)\n\n### Fixes\n\n- Fix the intermittent “AstrBot failed to start” error when launching the desktop app in v4.30.0 and v4.30.2.\n- Fix QQ Official silently discarding `At(qq=\"all\")`. Support `@everyone` in groups and guild channels while omitting the marker in private messages. (#11387)\n- Prevent saving plugin configuration before it loads or after a load failure, avoiding empty configuration submissions and unnecessary plugin reloads. (#11593)\n- Always require AstrBot administrator privileges for cross-session `send_message_to_user` calls, even when the computer-use administrator restriction is disabled. (#11631)\n- Keep plugin platform adapter `logo_token` values out of configuration forms and persisted settings, and restore adapter logos in statistics, conversations, traces, and other views. (#11502)\n- Improve Anthropic API key validation and default output limits, fix Gemini request parameter compatibility, and preserve configured MiniMax TTS speed, volume, and pitch. (#11187)\n\n### Maintenance\n\n- Remove timing dependencies from EventBus dispatch and lifecycle startup tests to improve reliability. (#11627)\n\n**Full Changelog**: https://github.com/AstrBotDevs/AstrBot/compare/v4.30.2...v4.30.3\n"
 }
