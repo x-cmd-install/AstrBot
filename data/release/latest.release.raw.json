@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7624841,
       "digest": "sha256:1475541a5195ba8fef0243a713634b636e89d39fd9e7da23abbc8a4f223567ad",
-      "download_count": 773,
+      "download_count": 1174,
       "created_at": "2026-12-09T15:52:35Z",
       "updated_at": "2026-12-09T15:52:36Z",
       "browser_download_url": "https://github.com/AstrBotDevs/AstrBot/releases/download/v4.30.4/AstrBot-v4.30.4-dashboard.zip"
