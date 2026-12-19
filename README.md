@@ -38,22 +38,22 @@ Total: **359,918** lines of code across **1381** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 48,546 · **Forks**: 3,831 · **Open issues**: 6,984 · **Contributors**: 450
+- **Stars**: 48,573 · **Forks**: 3,840 · **Open issues**: 6,986 · **Contributors**: 450
 
 ## Totals (cumulative)
 
-- **Releases**: 270 · **Merged PRs**: 2424 · **Open PRs**: 598 · **Closed issues**: 6226 · **Open issues**: 758 · **Commits**: 5866
+- **Releases**: 270 · **Merged PRs**: 2424 · **Open PRs**: 606 · **Closed issues**: 6236 · **Open issues**: 750 · **Commits**: 5866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 7 | 256 | 223 | 95 | 61 | 292 |
-| last60d | 2026-10-19 | 10 | 425 | 378 | 183 | 149 | 439 |
-| 90d | 2026-09-19 | 15 | 581 | 481 | 284 | 191 | 585 |
-| last180d | 2026-06-21 | 38 | 955 | 582 | 612 | 333 | 992 |
-| 360d | 2025-12-23 | 100 | 1843 | 596 | 3244 | 734 | 2230 |
-| last720d | 2024-12-28 | 100 | 2379 | 596 | 6066 | 758 | 4886 |
+| 30d | 2026-11-19 | 6 | 245 | 224 | 95 | 62 | 292 |
+| last60d | 2026-10-20 | 10 | 422 | 380 | 182 | 147 | 439 |
+| 90d | 2026-09-20 | 15 | 578 | 483 | 286 | 187 | 585 |
+| last180d | 2026-06-22 | 33 | 953 | 590 | 613 | 326 | 992 |
+| 360d | 2025-12-24 | 100 | 1842 | 604 | 3241 | 726 | 2230 |
+| last720d | 2024-12-29 | 100 | 2379 | 604 | 6076 | 750 | 4886 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for AstrBot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:51:08Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:20:35Z._
