@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-在任意聊天工具中，打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
+在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 
 [![x-cmd/install — AstrBot Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/AstrBot.svg?lang=zh)](https://x-cmd.com/install/AstrBot)
 
@@ -14,15 +14,15 @@ x install AstrBot
 
 ## 代码洞察
 
-合计: **362,549** 行代码（覆盖前 5 种语言、共 **1382** 个文件）。
+合计: **358,455** 行代码（覆盖前 5 种语言、共 **1334** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 266,556 | 4,194 | 36,612 | 899 |
-| Json | 38,131 | 0 | 7 | 168 |
-| TypeScript | 17,076 | 2,106 | 2,548 | 84 |
-| Vue | 14,439 | 171 | 1,111 | 215 |
-| Yaml | 14,004 | 40 | 2,301 | 16 |
+| Python | 266,768 | 4,089 | 36,373 | 894 |
+| Json | 36,315 | 0 | 7 | 136 |
+| TypeScript | 16,113 | 1,892 | 2,382 | 80 |
+| Vue | 13,933 | 155 | 1,052 | 208 |
+| Yaml | 12,984 | 40 | 2,013 | 16 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install AstrBot
 ## 发布
 
 - **最新版本**: `v4.30.5` (2026-12-16)
-- **最近提交**: 2026-12-22
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 1 个
 
 ## 流行度
 
-- **Star**: 48,677 · **Fork**: 3,855 · **开放 issue**: 7,011 · **贡献者**: 453
+- **Star**: 48,714 · **Fork**: 3,859 · **开放 issue**: 7,014 · **贡献者**: 452
 
 ## 累计统计
 
-- **发布数**: 270 · **已合并 PR**: 2467 · **开放 PR**: 616 · **已关闭 issue**: 6253 · **开放 issue**: 758 · **提交数**: 5900
+- **发布数**: 270 · **已合并 PR**: 2476 · **开放 PR**: 613 · **已关闭 issue**: 6257 · **开放 issue**: 757 · **提交数**: 5910
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 6 | 274 | 230 | 94 | 70 | 283 |
-| last60d | 2026-10-23 | 10 | 450 | 381 | 185 | 149 | 432 |
-| 90d | 2026-09-23 | 15 | 616 | 477 | 296 | 195 | 585 |
-| last180d | 2026-06-25 | 32 | 979 | 600 | 613 | 329 | 979 |
-| 360d | 2025-12-27 | 100 | 1872 | 614 | 3238 | 734 | 2226 |
-| last720d | 2025-01-01 | 100 | 2422 | 614 | 6093 | 758 | 4919 |
+| 30d | 2026-11-23 | 6 | 275 | 227 | 93 | 72 | 293 |
+| last60d | 2026-10-24 | 10 | 449 | 373 | 184 | 144 | 442 |
+| 90d | 2026-09-24 | 15 | 622 | 473 | 298 | 195 | 595 |
+| last180d | 2026-06-26 | 31 | 978 | 597 | 606 | 327 | 989 |
+| 360d | 2025-12-28 | 100 | 1877 | 611 | 3235 | 733 | 2236 |
+| last720d | 2025-01-02 | 100 | 2431 | 611 | 6097 | 757 | 4929 |
 
 ## Release 资产
 
@@ -70,4 +70,4 @@ AstrBot 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T07:02:50Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T06:35:52Z._
