@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-在任意聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
+在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
 
 [![x-cmd/install — AstrBot Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/AstrBot.svg)](https://x-cmd.com/install/AstrBot)
 
@@ -14,14 +14,14 @@ x install AstrBot
 
 ## Code insight
 
-Total: **359,849** lines of code across **1336** files in the top 5 languages.
+Total: **359,918** lines of code across **1336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 268,143 | 4,118 | 36,510 | 896 |
+| Python | 268,211 | 4,118 | 36,516 | 896 |
 | Json | 36,331 | 0 | 7 | 136 |
 | TypeScript | 16,116 | 1,892 | 2,383 | 80 |
-| Vue | 13,933 | 155 | 1,052 | 208 |
+| Vue | 13,934 | 155 | 1,052 | 208 |
 | Yaml | 12,984 | 40 | 2,013 | 16 |
 
 ## Source
@@ -38,22 +38,22 @@ Total: **359,849** lines of code across **1336** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 48,810 · **Forks**: 3,876 · **Open issues**: 7,025 · **Contributors**: 453
+- **Stars**: 48,835 · **Forks**: 3,882 · **Open issues**: 7,028 · **Contributors**: 454
 
 ## Totals (cumulative)
 
-- **Releases**: 270 · **Merged PRs**: 2485 · **Open PRs**: 620 · **Closed issues**: 6262 · **Open issues**: 763 · **Commits**: 5919
+- **Releases**: 270 · **Merged PRs**: 2489 · **Open PRs**: 626 · **Closed issues**: 6263 · **Open issues**: 765 · **Commits**: 5923
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 6 | 273 | 228 | 93 | 76 | 302 |
-| last60d | 2026-10-26 | 9 | 435 | 362 | 181 | 149 | 451 |
-| 90d | 2026-09-26 | 15 | 619 | 476 | 298 | 198 | 604 |
-| last180d | 2026-06-28 | 30 | 975 | 604 | 599 | 333 | 998 |
-| 360d | 2025-12-30 | 100 | 1878 | 618 | 3232 | 737 | 2245 |
-| last720d | 2025-01-04 | 100 | 2440 | 618 | 6102 | 763 | 4938 |
+| 30d | 2026-11-26 | 6 | 268 | 233 | 90 | 77 | 306 |
+| last60d | 2026-10-27 | 9 | 434 | 359 | 177 | 148 | 455 |
+| 90d | 2026-09-27 | 15 | 615 | 482 | 297 | 201 | 608 |
+| last180d | 2026-06-29 | 30 | 978 | 610 | 596 | 336 | 1002 |
+| 360d | 2025-12-31 | 100 | 1879 | 624 | 3228 | 738 | 2249 |
+| last720d | 2025-01-05 | 100 | 2444 | 624 | 6102 | 765 | 4942 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for AstrBot lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:54:35Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:35:51Z._
