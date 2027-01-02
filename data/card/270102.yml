@@ -1,0 +1,195 @@
+about:
+  description: "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨"
+  license: AGPL-3.0
+  homepage: https://astrbot.app
+  head: 3a87894
+  archived: false
+  latestVersion: "v4.30.5"
+  latestRelease: "v4.30.5"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:22:47Z
+timeline:
+  created: 2022-12-08
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-16
+  lastRelease: 2026-12-16
+  lastPrerelease: 
+popularity:
+  star: 49089
+  watcher: 106
+  fork: 3944
+  release: 270
+  contributor: 464
+  pullRequest: 4605
+  issue: 7063
+language:
+  Python: 12095018
+  Vue: 2664455
+  TypeScript: 640855
+  JavaScript: 328471
+  HTML: 33081
+  SCSS: 21981
+  CSS: 21309
+  Shell: 15751
+  PowerShell: 8406
+  Makefile: 1751
+  Dockerfile: 1501
+totalBytes: 15832579
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 225
+    openPR: 234
+    closedIssue: 78
+    openIssue: 78
+    commit: 241
+  last60d:
+    since: 2026-11-03
+    release: 8
+    mergedPR: 451
+    openPR: 376
+    closedIssue: 169
+    openIssue: 132
+    commit: 475
+  last90d:
+    since: 2026-10-04
+    release: 13
+    mergedPR: 623
+    openPR: 504
+    closedIssue: 288
+    openIssue: 206
+    commit: 615
+  last180d:
+    since: 2026-07-06
+    release: 28
+    mergedPR: 1002
+    openPR: 654
+    closedIssue: 596
+    openIssue: 333
+    commit: 1008
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 1921
+    openPR: 667
+    closedIssue: 3205
+    openIssue: 736
+    commit: 2272
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 2496
+    openPR: 667
+    closedIssue: 6136
+    openIssue: 762
+    commit: 4931
+total:
+  release: 270
+  mergedPR: 2546
+  openPR: 669
+  closedIssue: 6301
+  openIssue: 762
+  commit: 5970
+---
+path: /home/runner/.x-repo/github.com/AstrBotDevs/AstrBot
+collectedAt: 2027-01-02T07:22:57Z
+loc:
+  Python:
+    code: 291831
+    comments: 4391
+    blanks: 38407
+    files: 983
+  Json:
+    code: 37538
+    comments: 0
+    blanks: 7
+    files: 136
+  TypeScript:
+    code: 16303
+    comments: 1923
+    blanks: 2411
+    files: 82
+  Vue:
+    code: 14141
+    comments: 157
+    blanks: 1064
+    files: 210
+  Yaml:
+    code: 13254
+    comments: 40
+    blanks: 2024
+    files: 16
+  JavaScript:
+    code: 9010
+    comments: 294
+    blanks: 692
+    files: 60
+  Sass:
+    code: 871
+    comments: 47
+    blanks: 116
+    files: 17
+  Sh:
+    code: 822
+    comments: 46
+    blanks: 91
+    files: 5
+  Css:
+    code: 716
+    comments: 70
+    blanks: 127
+    files: 7
+  PowerShell:
+    code: 579
+    comments: 30
+    blanks: 53
+    files: 2
+  Html:
+    code: 161
+    comments: 0
+    blanks: 7
+    files: 7
+  Toml:
+    code: 137
+    comments: 5
+    blanks: 14
+    files: 2
+  Svg:
+    code: 62
+    comments: 0
+    blanks: 0
+    files: 10
+  Makefile:
+    code: 52
+    comments: 1
+    blanks: 9
+    files: 1
+  Dockerfile:
+    code: 37
+    comments: 1
+    blanks: 5
+    files: 1
+  Sql:
+    code: 14
+    comments: 1
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 25724
+    blanks: 12128
+    files: 636
+  Text:
+    code: 0
+    comments: 836
+    blanks: 0
+    files: 3
+total:
+  code: 458062
+  comments: 34888
+  blanks: 64574
+  files: 2179
+---
+
+---
